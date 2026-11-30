@@ -1,6 +1,6 @@
 {
   "source": "https://mabinogi.nexon.com/page/news/notice_list.asp",
-  "updatedAt": "2026-11-30T04:22:10.864621+00:00",
+  "updatedAt": "2026-11-30T15:54:38.709566+00:00",
   "status": "ok",
   "count": 8,
   "items": [
@@ -47,10 +47,10 @@
       "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893948"
     },
     {
-      "id": "4893944",
-      "title": "마비노기 2026 겨울 쇼케이스 'RE:MEMBER' 방송 사전 안내",
-      "date": "2026.11.26",
-      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893944"
+      "id": "4893946",
+      "title": "11/26(목) 정식 서버 패치 작업 변경점 안내",
+      "date": "2026.11.24",
+      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893946"
     }
   ]
 }
