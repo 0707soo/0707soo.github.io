@@ -1,9 +1,21 @@
 {
   "source": "https://mabinogi.nexon.com/page/news/notice_list.asp",
-  "updatedAt": "2026-12-01T06:18:39.224063+00:00",
+  "updatedAt": "2026-12-02T03:14:32.090535+00:00",
   "status": "ok",
   "count": 8,
   "items": [
+    {
+      "id": "4893959",
+      "title": "12/3(목) 정식 서버 패치 작업 변경점 안내",
+      "date": "2026.12.01",
+      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893959"
+    },
+    {
+      "id": "4893956",
+      "title": "Re:member 업데이트 사전 등록 & G29 사전 이벤트",
+      "date": "2026.11.27",
+      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893956"
+    },
     {
       "id": "4893939",
       "title": "12/10(목) 세공 도구 상품 판매 종료 및 변경사항 안내",
@@ -39,18 +51,6 @@
       "title": "2026년 12월 캐릭터 서버 이전, 낭만 농장/달빛 섬 이름 변경 서비스 진행일 안내",
       "date": "2026.11.26",
       "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893950"
-    },
-    {
-      "id": "4893948",
-      "title": "엘레노아 클래식 박스",
-      "date": "2026.11.26",
-      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893948"
-    },
-    {
-      "id": "4893946",
-      "title": "11/26(목) 정식 서버 패치 작업 변경점 안내",
-      "date": "2026.11.24",
-      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893946"
     }
   ]
 }
