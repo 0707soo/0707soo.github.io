@@ -1,9 +1,21 @@
 {
   "source": "https://mabinogi.nexon.com/page/news/notice_list.asp",
-  "updatedAt": "2026-12-02T03:14:32.090535+00:00",
+  "updatedAt": "2026-12-03T02:48:41.169076+00:00",
   "status": "ok",
   "count": 8,
   "items": [
+    {
+      "id": "4893958",
+      "title": "마일리지 서비스 시즌 11 초기화 사전 안내 (2026/12/10(목) 점검 시 초기화)",
+      "date": "2026.12.03",
+      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893958"
+    },
+    {
+      "id": "4893947",
+      "title": "밀레시안 웰컴 패키지 3종 및 빈 인형 가방 보관함 판매 종료 안내",
+      "date": "2026.12.03",
+      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893947"
+    },
     {
       "id": "4893959",
       "title": "12/3(목) 정식 서버 패치 작업 변경점 안내",
@@ -39,18 +51,6 @@
       "title": "G29 사전 이벤트",
       "date": "2026.11.27",
       "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893943"
-    },
-    {
-      "id": "4893955",
-      "title": "(내용추가3) 11/26(목) 패치 후 확인된 현상 안내",
-      "date": "2026.11.26",
-      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893955"
-    },
-    {
-      "id": "4893950",
-      "title": "2026년 12월 캐릭터 서버 이전, 낭만 농장/달빛 섬 이름 변경 서비스 진행일 안내",
-      "date": "2026.11.26",
-      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893950"
     }
   ]
 }
