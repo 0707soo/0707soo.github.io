@@ -1,9 +1,21 @@
 {
   "source": "https://mabinogi.nexon.com/page/news/notice_list.asp",
-  "updatedAt": "2026-12-08T08:22:41.528434+00:00",
+  "updatedAt": "2026-12-08T20:40:07.452688+00:00",
   "status": "ok",
   "count": 8,
   "items": [
+    {
+      "id": "4893972",
+      "title": "12/10(목) 정식 서버 점검 안내(05:30~13:00)",
+      "date": "2026.12.08",
+      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893972"
+    },
+    {
+      "id": "4893966",
+      "title": "에린에 새겨진 마법 같은 순간 이벤트 당첨자 안내",
+      "date": "2026.12.03",
+      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893966"
+    },
     {
       "id": "4893958",
       "title": "마일리지 서비스 시즌 11 초기화 사전 안내 (2026/12/10(목) 점검 시 초기화)",
@@ -15,12 +27,6 @@
       "title": "밀레시안 웰컴 패키지 3종 및 빈 인형 가방 보관함 판매 종료 안내",
       "date": "2026.12.03",
       "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893947"
-    },
-    {
-      "id": "4893959",
-      "title": "12/3(목) 정식 서버 패치 작업 변경점 안내",
-      "date": "2026.12.01",
-      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893959"
     },
     {
       "id": "4893956",
@@ -45,12 +51,6 @@
       "title": "종막의 찬가를 준비하라!",
       "date": "2026.11.27",
       "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893921"
-    },
-    {
-      "id": "4893943",
-      "title": "G29 사전 이벤트",
-      "date": "2026.11.27",
-      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893943"
     }
   ]
 }
