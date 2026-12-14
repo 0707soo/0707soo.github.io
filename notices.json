@@ -1,9 +1,21 @@
 {
   "source": "https://mabinogi.nexon.com/page/news/notice_list.asp",
-  "updatedAt": "2026-12-13T13:59:57.595221+00:00",
+  "updatedAt": "2026-12-14T04:53:15.232288+00:00",
   "status": "ok",
   "count": 8,
   "items": [
+    {
+      "id": "4893979",
+      "title": "넥슨&삼성 “PlayConnect” 서비스 테스트(CBT) 예정사항 및 사전 안내",
+      "date": "2026.12.14",
+      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893979"
+    },
+    {
+      "id": "4893991",
+      "title": "(수정) 12/11(금) 운영정책 위반 단속 결과 안내",
+      "date": "2026.12.11",
+      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893991"
+    },
     {
       "id": "4893990",
       "title": "(내용추가5) 12/10(목) 패치 후 확인된 현상 안내",
@@ -39,18 +51,6 @@
       "title": "베스퍼 위키드 위시박스",
       "date": "2026.12.10",
       "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893976"
-    },
-    {
-      "id": "4893975",
-      "title": "미스틱 아틀리에 S3",
-      "date": "2026.12.10",
-      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893975"
-    },
-    {
-      "id": "4893974",
-      "title": "마비노기 피버 시즌 이벤트 안내",
-      "date": "2026.12.10",
-      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893974"
     }
   ]
 }
