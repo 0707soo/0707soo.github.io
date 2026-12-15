@@ -1,9 +1,27 @@
 {
   "source": "https://mabinogi.nexon.com/page/news/notice_list.asp",
-  "updatedAt": "2026-12-14T21:52:12.738280+00:00",
+  "updatedAt": "2026-12-15T15:51:45.122959+00:00",
   "status": "ok",
   "count": 8,
   "items": [
+    {
+      "id": "4893995",
+      "title": "12/17(목) 정식 서버 점검 안내(02:30~11:30)",
+      "date": "2026.12.15",
+      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893995"
+    },
+    {
+      "id": "4893994",
+      "title": "12/17(목) 정식 서버 패치 작업 변경점 안내",
+      "date": "2026.12.15",
+      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893994"
+    },
+    {
+      "id": "4893931",
+      "title": "G29 협동 클리어 이벤트 1단계 목표 달성 및 보상 안내",
+      "date": "2026.12.14",
+      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893931"
+    },
     {
       "id": "4893991",
       "title": "(수정) 12/11(금) 운영정책 위반 단속 결과 안내",
@@ -12,7 +30,7 @@
     },
     {
       "id": "4893990",
-      "title": "(내용추가5) 12/10(목) 패치 후 확인된 현상 안내",
+      "title": "(내용추가6) 12/10(목) 패치 후 확인된 현상 안내",
       "date": "2026.12.10",
       "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893990"
     },
@@ -33,24 +51,6 @@
       "title": "G29 종막의 찬가 클리어 이벤트 안내",
       "date": "2026.12.10",
       "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893983"
-    },
-    {
-      "id": "4893977",
-      "title": "손자국메달 이벤트 (푸르메재단 넥슨어린이재활병원 개원 10주년) 안내",
-      "date": "2026.12.10",
-      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893977"
-    },
-    {
-      "id": "4893976",
-      "title": "베스퍼 위키드 위시박스",
-      "date": "2026.12.10",
-      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893976"
-    },
-    {
-      "id": "4893975",
-      "title": "미스틱 아틀리에 S3",
-      "date": "2026.12.10",
-      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893975"
     }
   ]
 }
