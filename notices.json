@@ -1,8 +1,56 @@
 {
   "source": "https://mabinogi.nexon.com/page/news/notice_list.asp",
-  "updatedAt": "2026-12-16T18:32:17.770190+00:00",
-  "status": "unavailable",
-  "count": 0,
-  "items": [],
-  "error": "403 Client Error: Forbidden for url: https://gamebulletin.nexon.com/mabinogi/inspection.aspx"
+  "updatedAt": "2026-12-17T00:40:50.158355+00:00",
+  "status": "ok",
+  "count": 8,
+  "items": [
+    {
+      "id": "4893995",
+      "title": "12/17(목) 정식 서버 점검 안내(02:30~11:30)",
+      "date": "2026.12.15",
+      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893995"
+    },
+    {
+      "id": "4893994",
+      "title": "12/17(목) 정식 서버 패치 작업 변경점 안내",
+      "date": "2026.12.15",
+      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893994"
+    },
+    {
+      "id": "4893931",
+      "title": "G29 협동 클리어 이벤트 1단계 목표 달성 및 보상 안내",
+      "date": "2026.12.14",
+      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893931"
+    },
+    {
+      "id": "4893991",
+      "title": "(수정) 12/11(금) 운영정책 위반 단속 결과 안내",
+      "date": "2026.12.11",
+      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893991"
+    },
+    {
+      "id": "4893990",
+      "title": "(내용추가6) 12/10(목) 패치 후 확인된 현상 안내",
+      "date": "2026.12.10",
+      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893990"
+    },
+    {
+      "id": "4893987",
+      "title": "RE:MEMBER 1차 업데이트 안내",
+      "date": "2026.12.10",
+      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893987"
+    },
+    {
+      "id": "4893985",
+      "title": "임프의 악몽 이벤트 안내",
+      "date": "2026.12.10",
+      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893985"
+    },
+    {
+      "id": "4893983",
+      "title": "G29 종막의 찬가 클리어 이벤트 안내",
+      "date": "2026.12.10",
+      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893983"
+    }
+  ]
 }
