@@ -1,9 +1,15 @@
 {
   "source": "https://mabinogi.nexon.com/page/news/notice_list.asp",
-  "updatedAt": "2026-12-22T07:11:46.861809+00:00",
+  "updatedAt": "2026-12-22T15:10:09.916036+00:00",
   "status": "ok",
   "count": 8,
   "items": [
+    {
+      "id": "4893998",
+      "title": "(내용추가) 12/17(목) 패치 후 확인된 현상 안내",
+      "date": "2026.12.17",
+      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893998"
+    },
     {
       "id": "4893932",
       "title": "G29 협동 클리어 이벤트 2단계 목표 달성 및 보상 안내",
@@ -27,12 +33,6 @@
       "title": "RE:MEMBER 1차 업데이트 안내",
       "date": "2026.12.10",
       "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893987"
-    },
-    {
-      "id": "4893983",
-      "title": "G29 종막의 찬가 클리어 이벤트 안내",
-      "date": "2026.12.10",
-      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893983"
     },
     {
       "id": "4893977",
