@@ -1,9 +1,15 @@
 {
   "source": "https://mabinogi.nexon.com/page/news/notice_list.asp",
-  "updatedAt": "2026-12-23T06:46:27.063350+00:00",
+  "updatedAt": "2026-12-23T14:31:43.052188+00:00",
   "status": "ok",
   "count": 8,
   "items": [
+    {
+      "id": "4894003",
+      "title": "종막의 찬가를 준비하라! 넥슨캐시 당첨자 안내",
+      "date": "2026.12.23",
+      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4894003"
+    },
     {
       "id": "4894004",
       "title": "12/24(목) 정기점검 미진행 안내",
@@ -39,12 +45,6 @@
       "title": "RE:MEMBER 1차 업데이트 안내",
       "date": "2026.12.10",
       "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893987"
-    },
-    {
-      "id": "4893976",
-      "title": "베스퍼 위키드 위시박스",
-      "date": "2026.12.10",
-      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893976"
     },
     {
       "id": "4893975",
