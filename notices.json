@@ -1,9 +1,15 @@
 {
   "source": "https://mabinogi.nexon.com/page/news/notice_list.asp",
-  "updatedAt": "2026-12-23T00:54:09.570847+00:00",
+  "updatedAt": "2026-12-23T06:46:27.063350+00:00",
   "status": "ok",
   "count": 8,
   "items": [
+    {
+      "id": "4894004",
+      "title": "12/24(목) 정기점검 미진행 안내",
+      "date": "2026.12.22",
+      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4894004"
+    },
     {
       "id": "4893998",
       "title": "(내용추가) 12/17(목) 패치 후 확인된 현상 안내",
@@ -24,7 +30,7 @@
     },
     {
       "id": "4893994",
-      "title": "(수정) 12/17(목) 정식 서버 패치 작업 변경점 안내",
+      "title": "(수정2) 12/17(목) 정식 서버 패치 작업 변경점 안내",
       "date": "2026.12.15",
       "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893994"
     },
@@ -33,12 +39,6 @@
       "title": "RE:MEMBER 1차 업데이트 안내",
       "date": "2026.12.10",
       "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893987"
-    },
-    {
-      "id": "4893977",
-      "title": "손자국메달 이벤트 (푸르메재단 넥슨어린이재활병원 개원 10주년) 안내",
-      "date": "2026.12.10",
-      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893977"
     },
     {
       "id": "4893976",
