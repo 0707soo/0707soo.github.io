@@ -1,6 +1,6 @@
 {
   "source": "https://mabinogi.nexon.com/page/news/notice_list.asp",
-  "updatedAt": "2026-12-27T18:39:14.916436+00:00",
+  "updatedAt": "2026-12-27T22:43:15.134091+00:00",
   "status": "ok",
   "count": 8,
   "items": [
@@ -29,12 +29,6 @@
       "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893932"
     },
     {
-      "id": "4893993",
-      "title": "2026 크리스마스 온타임 이벤트",
-      "date": "2026.12.17",
-      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893993"
-    },
-    {
       "id": "4893994",
       "title": "(수정2) 12/17(목) 정식 서버 패치 작업 변경점 안내",
       "date": "2026.12.15",
@@ -45,6 +39,12 @@
       "title": "RE:MEMBER 1차 업데이트 안내",
       "date": "2026.12.10",
       "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893987"
+    },
+    {
+      "id": "4893976",
+      "title": "베스퍼 위키드 위시박스",
+      "date": "2026.12.10",
+      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893976"
     },
     {
       "id": "4893975",
