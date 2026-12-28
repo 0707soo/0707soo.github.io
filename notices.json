@@ -1,9 +1,15 @@
 {
   "source": "https://mabinogi.nexon.com/page/news/notice_list.asp",
-  "updatedAt": "2026-12-28T02:32:17.483335+00:00",
+  "updatedAt": "2026-12-28T10:39:11.457753+00:00",
   "status": "ok",
   "count": 8,
   "items": [
+    {
+      "id": "4894008",
+      "title": "밀레시안 여러분, 따뜻한 크리스마스 보내세요.",
+      "date": "2026.12.23",
+      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4894008"
+    },
     {
       "id": "4894003",
       "title": "종막의 찬가를 준비하라! 넥슨캐시 당첨자 안내",
@@ -21,12 +27,6 @@
       "title": "(내용추가) 12/17(목) 패치 후 확인된 현상 안내",
       "date": "2026.12.17",
       "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893998"
-    },
-    {
-      "id": "4893932",
-      "title": "G29 협동 클리어 이벤트 2단계 목표 달성 및 보상 안내",
-      "date": "2026.12.17",
-      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893932"
     },
     {
       "id": "4893994",
