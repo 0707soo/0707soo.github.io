@@ -1,14 +1,20 @@
 {
   "source": "https://mabinogi.nexon.com/page/news/notice_list.asp",
-  "updatedAt": "2026-12-29T03:49:21.549779+00:00",
+  "updatedAt": "2026-12-29T11:51:53.786229+00:00",
   "status": "ok",
   "count": 8,
   "items": [
     {
-      "id": "4894008",
-      "title": "밀레시안 여러분, 따뜻한 크리스마스 보내세요.",
-      "date": "2026.12.23",
-      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4894008"
+      "id": "4894011",
+      "title": "12/31(목) 정식 서버 점검 안내(06:00~11:30)",
+      "date": "2026.12.29",
+      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4894011"
+    },
+    {
+      "id": "4893933",
+      "title": "G29 협동 클리어 이벤트 3단계 목표 달성 및 보상 안내",
+      "date": "2026.12.28",
+      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893933"
     },
     {
       "id": "4894003",
@@ -17,28 +23,22 @@
       "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4894003"
     },
     {
-      "id": "4894004",
-      "title": "12/24(목) 정기점검 미진행 안내",
-      "date": "2026.12.22",
-      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4894004"
-    },
-    {
-      "id": "4893998",
-      "title": "(내용추가) 12/17(목) 패치 후 확인된 현상 안내",
-      "date": "2026.12.17",
-      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893998"
-    },
-    {
-      "id": "4893994",
-      "title": "(수정2) 12/17(목) 정식 서버 패치 작업 변경점 안내",
-      "date": "2026.12.15",
-      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893994"
-    },
-    {
       "id": "4893987",
       "title": "RE:MEMBER 1차 업데이트 안내",
       "date": "2026.12.10",
       "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893987"
+    },
+    {
+      "id": "4893985",
+      "title": "임프의 악몽 이벤트 안내",
+      "date": "2026.12.10",
+      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893985"
+    },
+    {
+      "id": "4893983",
+      "title": "G29 종막의 찬가 클리어 이벤트 안내",
+      "date": "2026.12.10",
+      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893983"
     },
     {
       "id": "4893976",
