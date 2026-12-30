@@ -1,6 +1,6 @@
 {
   "source": "https://mabinogi.nexon.com/page/news/notice_list.asp",
-  "updatedAt": "2026-12-30T07:30:03.548040+00:00",
+  "updatedAt": "2026-12-30T15:28:39.732254+00:00",
   "status": "ok",
   "count": 8,
   "items": [
@@ -41,16 +41,16 @@
       "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893983"
     },
     {
-      "id": "4893976",
-      "title": "베스퍼 위키드 위시박스",
-      "date": "2026.12.10",
-      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893976"
-    },
-    {
       "id": "4893975",
       "title": "미스틱 아틀리에 S3",
       "date": "2026.12.10",
       "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893975"
+    },
+    {
+      "id": "4893974",
+      "title": "마비노기 피버 시즌 이벤트 안내",
+      "date": "2026.12.10",
+      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893974"
     }
   ]
 }
