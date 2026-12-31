@@ -1,6 +1,6 @@
 {
   "source": "https://mabinogi.nexon.com/page/news/notice_list.asp",
-  "updatedAt": "2026-12-30T21:33:58.630592+00:00",
+  "updatedAt": "2026-12-31T02:02:49.007858+00:00",
   "status": "ok",
   "count": 8,
   "items": [
@@ -15,12 +15,6 @@
       "title": "G29 협동 클리어 이벤트 3단계 목표 달성 및 보상 안내",
       "date": "2026.12.28",
       "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893933"
-    },
-    {
-      "id": "4894003",
-      "title": "종막의 찬가를 준비하라! 넥슨캐시 당첨자 안내",
-      "date": "2026.12.23",
-      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4894003"
     },
     {
       "id": "4893987",
@@ -51,6 +45,12 @@
       "title": "마비노기 피버 시즌 이벤트 안내",
       "date": "2026.12.10",
       "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893974"
+    },
+    {
+      "id": "4893970",
+      "title": "밀레시안 웰컴 패키지 2종 판매 안내",
+      "date": "2026.12.10",
+      "url": "https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893970"
     }
   ]
 }
